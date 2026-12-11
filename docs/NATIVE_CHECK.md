@@ -90,3 +90,8 @@ Mark each line OK or write the correction next to it.
 39. Share image `assets/og-image-ar.png`: امشِ لتفتح تطبيقاتك.
 40. Share image `assets/og-image-ar.png`: الصومالية · الإنجليزية · العربية
 41. Share image `assets/og-image-ar.png`: متوفر الآن على App Store
+
+## Android section of the privacy pages (11 Dec 2026)
+
+`so/privacy.html` and `ar/privacy.html` show the new "Socod on Android" section in English (marked `lang="en" dir="ltr"`)
+until a Somali and Arabic version is written and checked by a native speaker. Only the "last updated" date changed in Somali and Arabic.
