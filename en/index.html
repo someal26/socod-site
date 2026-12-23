@@ -6,6 +6,8 @@
 <title>Socod: Walk to Unlock Apps for iPhone</title>
 <meta name="description" content="Socod locks the apps you choose until you walk or work out. In Somali, English and Arabic. Free on iPhone, with optional Premium.">
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../home.css">
+<link rel="preload" as="image" href="../assets/dawn-road.webp" type="image/webp">
 <link rel="preload" as="image" href="../assets/socod-icon-288.webp" type="image/webp">
 <meta name="apple-itunes-app" content="app-id=6824004642">
 <link rel="canonical" href="https://someal26.github.io/socod-site/en/">
@@ -31,6 +33,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://someal26.github.io/socod-site/assets/og-image-en.png">
 <script src="../assets/site.js" defer></script>
+<script src="../assets/home.js" defer></script>
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
@@ -49,9 +52,15 @@
 <p class="actions"><a class="cta" data-appstore href="https://apps.apple.com/us/app/socod-walk-to-unlock-apps/id6824004642">Get Socod on the App Store</a><span class="ctanote">Free on iPhone · Premium is optional</span></p>
 <ul class="trust"><li>No sign-up</li><li>No ads or tracking</li><li>Calls always work</li></ul>
 </div>
-<figure class="hero-visual"><picture><source media="(min-width:900px)" srcset="../assets/socod-me-en.webp" type="image/webp"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="340" height="493" loading="lazy" decoding="async" alt="Socod progress screen: level and XP, steps this week, and badges."></picture></figure>
+<div class="demo" id="demo" data-locked="Locked until you walk" data-open="Your apps are open" data-goal="steps to go" data-done="Walk done" data-walk="Take a walk" data-again="Start again">
+<div class="phone"><div class="scr"><div class="sun" aria-hidden="true"></div><p class="st" id="d-st" role="status">Locked until you walk</p><p class="num" id="d-n" dir="ltr">0</p><p class="left"><b id="d-l" dir="ltr">1000</b> <span id="d-g">steps to go</span></p>
+<div class="blocks" id="d-b" dir="ltr" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><ul class="apps" aria-hidden="true"><li class="a0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h4l2-3h4l2 3h4v11H4zM12 17a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7z"/></svg><span class="lk" aria-hidden="true"></span></li><li class="a1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span class="lk" aria-hidden="true"></span></li><li class="a2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-4 4v-4H4z"/></svg><span class="lk" aria-hidden="true"></span></li><li class="a3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a4 4 0 0 1 4 4v1a3.500 3.500 0 0 1-6 2.500H9A3.500 3.500 0 0 1 3 13v-1a4 4 0 0 1 4-4zM8 10v4M6 12h4M16 11h.01M18 13h.01"/></svg><span class="lk" aria-hidden="true"></span></li></ul><button type="button" id="d-go">Take a walk</button></div></div>
+<p class="dn">An example of how the lock works. Your real steps are counted by your iPhone.</p></div>
 </section>
 <section aria-labelledby="how"><h2 id="how">How it works</h2><ol class="steps"><li><h3>Pick your apps and your time</h3><p>Choose the apps that take over your mornings and the window they stay locked, up to 6 hours.</p></li><li><h3>Walk or work out</h3><p>Socod counts your steps live from the iPhone's motion sensor, or exercise minutes from Apple Health and the built-in home workout.</p></li><li><h3>Your apps open</h3><p>Reach your goal and they unlock. Even if you don't, the lock always ends when your window ends.</p></li></ol></section>
+<section class="goal" aria-labelledby="gh"><h2 id="gh">What is a good first goal?</h2><p>Pick the time you have in the morning. Start small: you can change it any day.</p>
+<div class="gp" id="g-p"><button type="button" data-min="5" data-t="A gentle start." aria-pressed="false"><b>5</b> min</button><button type="button" data-min="10" data-t="Socod starts here." aria-pressed="true"><b>10</b> min</button><button type="button" data-min="15" data-t="A solid morning walk." aria-pressed="false"><b>15</b> min</button><button type="button" data-min="20" data-t="For when it feels easy." aria-pressed="false"><b>20</b> min</button></div>
+<div class="go" role="status"><b class="num" id="g-n" dir="ltr">1000</b><p id="g-t" data-about="About {s} steps, at an easy pace of roughly 100 steps a minute.">Socod starts here. About 1000 steps, at an easy pace of roughly 100 steps a minute.</p></div><p class="fine">A simple sum on this page, not health advice. Nothing is saved.</p></section>
 <section aria-labelledby="price"><h2 id="price">Simple pricing</h2>
 <div class="plans">
 <div class="plan"><h3>Free</h3><p class="amount">$0</p><p>The full daily lock: choose your apps, walk or work out, unlock.</p></div>
@@ -63,6 +72,7 @@
 <section class="final" id="get" aria-labelledby="final"><h2 id="final">Start tomorrow morning</h2>
 <p class="actions"><a class="cta" data-appstore href="https://apps.apple.com/us/app/socod-walk-to-unlock-apps/id6824004642">Get Socod on the App Store</a></p>
 <p>Questions? Write to <a class="email" href="mailto:myccharlotte+socod@gmail.com">myccharlotte+socod@gmail.com</a></p>
+<p class="andr"><b>On Android?</b> Socod for Android is not in Google Play yet.</p>
 </section>
 </main>
 <footer>

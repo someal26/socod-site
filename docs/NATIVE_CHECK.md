@@ -95,3 +95,7 @@ Mark each line OK or write the correction next to it.
 
 `so/privacy.html` and `ar/privacy.html` show the new "Socod on Android" section in English (marked `lang="en" dir="ltr"`)
 until a Somali and Arabic version is written and checked by a native speaker. Only the "last updated" date changed in Somali and Arabic.
+
+## Added 23 Dec 2026 (lock example, first-goal helper, Android note)
+
+Check every line inside `<div class="demo">`, `<section class="goal">` and `<p class="andr">` in `so/index.html` and `ar/index.html`.
