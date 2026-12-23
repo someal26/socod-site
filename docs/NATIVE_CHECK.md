@@ -99,3 +99,6 @@ until a Somali and Arabic version is written and checked by a native speaker. On
 ## Added 23 Dec 2026 (lock example, first-goal helper, Android note)
 
 Check every line inside `<div class="demo">`, `<section class="goal">` and `<p class="andr">` in `so/index.html` and `ar/index.html`.
+
+## 23 Dec 2026: new headline and demo note
+The old headline said the whole phone waits; only the chosen apps are locked. New lines to check in Somali and Arabic: the page headline and the note under the try-it lock.

@@ -1,6 +1,7 @@
 """Landing page test: python3 tests/e2e.py. No network; checks three languages at three widths."""
 import http.server,threading,functools,sys
 from playwright.sync_api import sync_playwright,expect
+import isolate  # real servers are unreachable from here on
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a): pass
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=''+__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'..')+'')); threading.Thread(target=srv.serve_forever,daemon=True).start(); U=f'http://127.0.0.1:{srv.server_address[1]}/'
